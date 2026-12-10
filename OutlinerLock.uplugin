@@ -1,0 +1,20 @@
+﻿{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Outliner Lock",
+	"Description": "A padlock column in the level Outliner. Locked actors ignore viewport clicks and box selects but can still be picked in the Outliner. Drag down the column to lock several rows; a folder's padlock locks everything inside. Click a folder pinned at the top of the Outliner to collapse it.",
+	"Category": "Editor",
+	"CreatedBy": "Joao Viegas",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "OutlinerLock",
+			"Type": "Editor",
+			"LoadingPhase": "PostEngineInit",
+			"PlatformAllowList": [ "Win64" ]
+		}
+	]
+}
